@@ -208,6 +208,13 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--mut)}
 .foot .sp{flex:1}
 .foot a{color:var(--mut);font-size:14px}.foot a:hover{color:var(--amber)}
 .copy{margin-top:26px;font-size:12.5px;color:var(--mut2);line-height:1.6}
+.ny{border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(242,182,92,.09),rgba(255,122,60,.04))}
+.ny[hidden]{display:none}
+.ny .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.ny svg{width:22px;height:22px;flex:none}
+.ny p{font-size:13.5px;line-height:1.55;color:var(--mut);word-break:keep-all}
+.ny p b{color:var(--tx);margin-right:8px;font-family:var(--disp)}
+@media(max-width:520px){.ny p b{display:block;margin:0}}
 </style>
 </head>
 <body>
@@ -222,6 +229,9 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--mut)}
   <a class="link" href="./index.html">한국어</a>
   <a class="btn btn-pri btn-sm" href="#price">Notify me</a>
 </div></nav>
+
+<div class="ny" id="ny" role="region" aria-label="New Year greeting" hidden><div class="wrap"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="#F2B65C" stroke-width="2" stroke-linecap="round"><path d="M4 10v4"/><path d="M8 7v10"/><path d="M12 4v16"/><path d="M16 8v8"/><path d="M20 10.5v3"/></g></svg><p><b>Happy New Year.</b>In 2027, too, VoiceCam will be right beside you, recording the moments that matter.</p></div></div>
+<script>(function(){var k=new Date(Date.now()+324e5).toISOString().slice(0,10);if(k>="2027-01-01"&&k<="2027-01-15"){document.getElementById("ny").hidden=false}})();</script>
 
 <!-- HERO -->
 <header class="hero" id="hero"><div class="wrap">

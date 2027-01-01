@@ -261,6 +261,13 @@ footer{border-top:1px solid var(--line);padding:34px 0 90px}
   .mbar .l span{font-size:11px;color:var(--mut)}
   .mbar .go{margin-left:auto;background:linear-gradient(135deg,var(--amber2),var(--ember));color:#241400;font-weight:800;padding:12px 18px;border-radius:12px;font-size:14.5px;white-space:nowrap}
 }
+.ny{border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(242,182,92,.09),rgba(255,122,60,.04))}
+.ny[hidden]{display:none}
+.ny .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.ny svg{width:22px;height:22px;flex:none}
+.ny p{font-size:13.5px;line-height:1.55;color:var(--mut);word-break:keep-all}
+.ny p b{color:var(--tx);margin-right:8px;font-family:var(--disp)}
+@media(max-width:520px){.ny p b{display:block;margin:0}}
 </style>
 </head>
 <body>
@@ -275,6 +282,9 @@ footer{border-top:1px solid var(--line);padding:34px 0 90px}
   <a class="btn btn-ghost btn-sm nav-inq" href="mailto:korsales.dev@gmail.com?subject=보이스캠 도입·구매 문의">문의</a>
   <a class="btn btn-pri btn-sm" href="mailto:korsales.dev@gmail.com?subject=보이스캠 출시 알림 신청">🔔 출시 알림</a>
 </div></nav>
+
+<div class="ny" id="ny" role="region" aria-label="새해 인사" hidden><div class="wrap"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="#F2B65C" stroke-width="2" stroke-linecap="round"><path d="M4 10v4"/><path d="M8 7v10"/><path d="M12 4v16"/><path d="M16 8v8"/><path d="M20 10.5v3"/></g></svg><p><b>새해 복 많이 받으세요.</b>2027년에도 중요한 순간을 놓치지 않도록, 보이스캠이 곁에서 기록하겠습니다.</p></div></div>
+<script>(function(){var k=new Date(Date.now()+324e5).toISOString().slice(0,10);if(k>="2027-01-01"&&k<="2027-01-15"){document.getElementById("ny").hidden=false}})();</script>
 
 <!-- 1. HERO -->
 <header class="hero" id="hero"><div class="wrap hero-grid">
