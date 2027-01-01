@@ -5,6 +5,12 @@
     <loc>https://voicecam.net/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
     <lastmod>2026-07-07</lastmod>
     <priority>1.0</priority>
   </url>
@@ -12,6 +18,12 @@
     <loc>https://voicecam.net/index-en.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
     <lastmod>2026-07-07</lastmod>
     <priority>0.7</priority>
   </url>
@@ -94,5 +106,80 @@
     <loc>https://voicecam.net/memohae/</loc>
     <lastmod>2026-07-17</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/index-ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/index-zh.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/index-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/index-fr.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/index-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voicecam.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicecam.net/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voicecam.net/index-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://voicecam.net/index-zh.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicecam.net/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voicecam.net/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicecam.net/index-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicecam.net/index-en.html"/>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/privacy-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://voicecam.net/terms-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>
